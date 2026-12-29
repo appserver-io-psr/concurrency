@@ -27,7 +27,7 @@ namespace AppserverIo\Psr\Concurrency;
  * @link      https://github.com/appserver-io-psr/concurrency
  * @link      http://www.appserver.io
  */
-class DummyTest extends \PHPUnit_Framework_TestCase
+class DummyTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
